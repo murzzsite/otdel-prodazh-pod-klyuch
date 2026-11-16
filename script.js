@@ -206,7 +206,7 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/QR6EY6C9YY'
       sum.textContent = '';
       const b = s => { const e = document.createElement('b'); e.textContent = s; return e; };
       sum.append('Выручка ', rub(rev), ' → ', b(rub(after)), ' в месяц');
-      how.textContent = 'Это +' + rub(after - rev) + ' в месяц и +' + rub((after - rev) * 12) + ' за год. Чтобы получить +20%, чек вырастает на 10% (до ' + rub(chk * 1.1) + '), а конверсия с ' + conv.toString().replace('.', ',') + '% до ' + conv2.toFixed(1).replace('.', ',') + '% на том же потоке заявок. Сделок в месяц: ' + deals.toFixed(1).replace('.', ',') + ' → ' + (deals * 1.2 / 1.1 * 1.1).toFixed(1).replace('.', ',') + '.';
+      how.textContent = 'Это +' + rub(after - rev) + ' в месяц и +' + rub((after - rev) * 12) + ' за год. Чтобы получить рост на 20%, чек вырастает на 10% (до ' + rub(chk * 1.1) + '), а конверсия с ' + conv.toString().replace('.', ',') + '% до ' + conv2.toFixed(1).replace('.', ',') + '% на том же потоке заявок. Сделок в месяц: ' + deals.toFixed(1).replace('.', ',') + ' → ' + (deals * 1.2 / 1.1 * 1.1).toFixed(1).replace('.', ',') + '.';
     };
     [R, C, V].forEach(e => e.addEventListener('input', render)); render();
   });
