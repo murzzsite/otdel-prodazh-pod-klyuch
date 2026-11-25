@@ -237,6 +237,8 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/QR6EY6C9YY'
     const btn = form.querySelector('button[type="submit"]'), orig = btn.textContent;
     const payload = {}; new FormData(form).forEach((v, k) => { payload[k] = v; });
     if (payload._gotcha) return;
+    if (!payload.consent) { btn.textContent = 'Отметьте согласие на обработку данных'; setTimeout(() => btn.textContent = orig, 3000); return; }
+    delete payload.consent;
     if (!payload.name || !payload.phone) { btn.textContent = 'Заполните имя и контакт'; setTimeout(() => btn.textContent = orig, 2500); return; }
     payload.comment = 'Выручка в месяц: ' + payload.revenue;
     btn.disabled = true; btn.textContent = 'Отправляем...';

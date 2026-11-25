@@ -1,0 +1,6 @@
+# SITE_URL: при переносе на домен заменить адрес карты сайта на https://<домен>/sitemap.xml
+# Пока сайт на github.io, robots.txt учитывается поисковиками только в корне домена.
+User-agent: *
+Allow: /
+
+Sitemap: https://murzzsite.github.io/otdel-prodazh-pod-klyuch/sitemap.xml
