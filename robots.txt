@@ -3,4 +3,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://murzzsite.github.io/otdel-prodazh-pod-klyuch/sitemap.xml
+Sitemap: https://victorysd.site/sitemap.xml

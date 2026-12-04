@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- SITE_URL: при переносе на домен заменить https://murzzsite.github.io/otdel-prodazh-pod-klyuch/ на адрес домена -->
+<!-- SITE_URL: при переносе на домен заменить https://victorysd.site/ на адрес домена -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://murzzsite.github.io/otdel-prodazh-pod-klyuch/</loc>
+    <loc>https://victorysd.site/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://murzzsite.github.io/otdel-prodazh-pod-klyuch/presentation.html</loc>
+    <loc>https://victorysd.site/presentation.html</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
