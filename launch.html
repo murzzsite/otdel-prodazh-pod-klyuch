@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Набор для запуска бота · Отдел продаж под ключ</title>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box}body{margin:0;background:#f1f4f1;color:#11222b;font:17px/1.55 'Onest',system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:36px 18px 64px}
+h1,h2{font-family:'Unbounded','Onest',sans-serif;line-height:1.15;overflow-wrap:break-word}h1{font-size:clamp(25px,6vw,42px);margin:0 0 12px}h2{font-size:clamp(20px,4.5vw,26px);margin:44px 0 14px;border-top:2px solid #1d7a86;padding-top:18px}
+.post{white-space:pre-wrap;overflow-wrap:anywhere;background:#fbfcfa;padding:20px;border-radius:12px;margin:0 0 14px;border:1px solid #bfdcdf}
+.b{display:inline-block;background:#1d7a86;color:#fff;border:0;border-radius:8px;padding:12px 20px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.b:focus-visible{outline:3px solid #11222b;outline-offset:2px}
+.st{margin:0 0 26px}.st h3{margin:0 0 8px;font-size:18px}
+.q{max-width:300px;text-align:center}.q img{width:100%;height:auto;background:#fff;border-radius:12px;display:block;margin-bottom:12px;border:1px solid #bfdcdf}
+a{color:#1d7a86}.b{color:#fff}.mute{color:#3d4f58}</style></head><body><main>
+<h1>Набор для запуска бота</h1>
+<p>Отдел продаж под ключ · консалтинг для B2B. Бот: <a href="https://t.me/Khlebova_bot">t.me/Khlebova_bot</a></p>
+<h2>Пост на страницу или в канал</h2>
+<div class="post" id="post">Продажи держатся на двух-трёх менеджерах, CRM заполняется «как получится», а заявки из рекламы до сделок доходят не все? Для владельцев B2B-компаний это частая картина.
+
+Я выстраиваю системные отделы продаж: разбираю воронку, настраиваю CRM и отчёты, пишу регламенты и скрипты, чтобы результат не зависел от одного сильного менеджера.
+
+Чтобы вам было проще присмотреться к теме, собрала короткую игру в Telegram. Проходите её, а в конце заберёте гайд.
+
+Запустить: https://t.me/Khlebova_bot</div>
+<button class="b" id="copy" type="button">Скопировать текст</button>
+<h2>Три сторис</h2>
+<p class="mute">Тексты для сторис: накладывайте на свой фон или фото. В последней добавьте стикер-ссылку на бота.</p>
+<div class="st"><h3>Сторис 1</h3><div class="post" id="s1">Сильный менеджер ушёл, а вместе с ним ушли клиенты. Знакомо?
+
+Так бывает, когда продажи держатся на людях, а не на системе.</div><button class="b" type="button" data-st="s1">Скопировать сторис 1</button></div>
+<div class="st"><h3>Сторис 2</h3><div class="post" id="s2">Заявки есть, а до сделки доходит малая часть. Где именно воронка теряет клиентов, видно по цифрам каждого этапа, если CRM настроена и отчёты читаются.</div><button class="b" type="button" data-st="s2">Скопировать сторис 2</button></div>
+<div class="st"><h3>Сторис 3</h3><div class="post" id="s3">Собрала короткую игру про отдел продаж. В конце вас ждёт гайд.
+
+Бот в Telegram: https://t.me/Khlebova_bot
+Ссылка в стикере.</div><button class="b" type="button" data-st="s3">Скопировать сторис 3</button></div>
+
+<button class="b" id="cl" type="button">Скопировать ссылку на бота</button>
+<h2>QR-код на бота</h2>
+<p class="mute">Подойдёт для визитки, презентации и печати. Перед тиражом проверьте код камерой телефона.</p>
+<div class="q"><img src="launch/qr.png" alt="QR-код на бота t.me/Khlebova_bot" width="396" height="396"><a class="b" href="launch/qr.png" download="qr-Khlebova_bot.png">Скачать QR-код</a></div>
+</main><script>
+function cp(btn,text){var old=btn.textContent;function ok(){btn.textContent='Скопировано';setTimeout(function(){btn.textContent=old},1600)}
+function fb(){var a=document.createElement('textarea');a.value=text;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();ok()}
+navigator.clipboard?navigator.clipboard.writeText(text).then(ok,fb):fb()}
+document.getElementById('copy').onclick=function(){cp(this,document.getElementById('post').textContent)};
+document.getElementById('cl').onclick=function(){cp(this,'https://t.me/Khlebova_bot')};
+document.querySelectorAll('[data-st]').forEach(function(b){b.onclick=function(){cp(this,document.getElementById(this.dataset.st).textContent)}});
+</script></body></html>
