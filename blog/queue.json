@@ -1,0 +1,24 @@
+{
+  "site": "https://victorysd.site",
+  "updated": "2026-12-10",
+  "awaiting": [
+    {
+      "slug": "gde-teryayutsya-zayavki-v-voronke",
+      "path": "articles/gde-teryayutsya-zayavki-v-voronke.md",
+      "title": "Где теряются заявки: как проверить воронку продаж в B2B",
+      "description": "Как собственнику B2B-компании найти этап, на котором теряются заявки: что посчитать, какие записи посмотреть и что исправить до увеличения рекламы.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://victorysd.site/blog/preview/9e2ca3e3a856/gde-teryayutsya-zayavki-v-voronke/"
+    },
+    {
+      "slug": "prodazhi-derzhatsya-na-menedzherah",
+      "path": "articles/prodazhi-derzhatsya-na-menedzherah.md",
+      "title": "Продажи держатся на менеджерах: как перенести их в систему компании",
+      "description": "Что происходит, когда клиенты и договорённости живут в голове менеджера, и что описать в первую очередь, чтобы продажи не уходили вместе с человеком.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://victorysd.site/blog/preview/d6846669d89c/prodazhi-derzhatsya-na-menedzherah/"
+    }
+  ],
+  "scheduled": [],
+  "published": []
+}
