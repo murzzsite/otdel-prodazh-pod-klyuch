@@ -1,0 +1,40 @@
+{
+  "siteName": "Отдел продаж под ключ",
+  "siteUrl": "https://victorysd.site",
+  "lang": "ru",
+  "repo": "murzzsite/otdel-prodazh-pod-klyuch",
+  "ref": "QR6EY6C9YY",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Статьи о построении отдела продаж для B2B-компаний Москвы и области.",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Отдел продаж под ключ",
+    "jobTitle": "",
+    "type": "Organization"
+  },
+  "ctaTitle": "Хотите разобрать вашу воронку?",
+  "ctaText": "Оставьте контакт: обсудим, где у вас теряются заявки, и подходит ли вам такая работа.",
+  "ctaButton": "Обсудить проект",
+  "ctaUrl": "/#contact",
+  "disclaimer": "",
+  "telegramNotify": true,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/presentation.html"
+  ],
+  "indexNowKey": "30e1710937936f5bf084f6a9f1596e08",
+  "previewSecret": "f9bf1332c39ef20e",
+  "theme": {
+    "accent": "var(--teal)",
+    "bg": "var(--ground)",
+    "surface": "var(--paper)",
+    "ink": "var(--ink)",
+    "text": "var(--ink)",
+    "soft": "var(--ink2)",
+    "line": "var(--mint)",
+    "accent-soft": "color-mix(in srgb, var(--teal) 10%, #ffffff)"
+  }
+}
