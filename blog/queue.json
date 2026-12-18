@@ -3,14 +3,6 @@
   "updated": "2026-12-18",
   "awaiting": [
     {
-      "slug": "crm-zapolnyaetsya-kak-pridetsya",
-      "path": "articles/crm-zapolnyaetsya-kak-pridetsya.md",
-      "title": "CRM есть, а цифр нет: как навести порядок в продажах",
-      "description": "Почему менеджеры не ведут CRM, какие поля и этапы действительно нужны и как получить отчёты, по которым можно управлять продажами B2B.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://victorysd.site/blog/preview/54681ff85529/crm-zapolnyaetsya-kak-pridetsya/"
-    },
-    {
       "slug": "gde-teryayutsya-zayavki-v-voronke",
       "path": "articles/gde-teryayutsya-zayavki-v-voronke.md",
       "title": "Где теряются заявки: как проверить воронку продаж в B2B",
@@ -28,5 +20,12 @@
     }
   ],
   "scheduled": [],
-  "published": []
+  "published": [
+    {
+      "slug": "crm-zapolnyaetsya-kak-pridetsya",
+      "title": "CRM есть, а цифр нет: как навести порядок в продажах",
+      "url": "https://victorysd.site/blog/crm-zapolnyaetsya-kak-pridetsya/",
+      "date": "2026-12-18"
+    }
+  ]
 }
