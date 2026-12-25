@@ -27,7 +27,7 @@ function markNotified(rel) {
   fs.writeFileSync(f, s);
 }
 
-for (const d of report.drafts.filter(d => !d.notified)) {
+for (const d of report.drafts.filter(d => !d.notified && d.notify !== false)) {
   const ok = await worker('/blog/draft', { path: d.path, slug: d.slug, title: d.title, description: d.description, reading_time: d.reading_time, preview_url: d.preview_url });
   if (ok) { markNotified(d.path); console.log(`notify: черновик отправлен клиенту — ${d.slug}`); }
 }

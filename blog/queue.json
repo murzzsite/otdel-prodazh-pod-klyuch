@@ -1,7 +1,16 @@
 {
   "site": "https://victorysd.site",
   "updated": "2026-12-25",
-  "awaiting": [],
+  "awaiting": [
+    {
+      "slug": "razbor-zvonkov-b2b",
+      "path": "articles/razbor-zvonkov-b2b.md",
+      "title": "Как разбирать звонки менеджеров в B2B и доводить разговор до следующего шага",
+      "description": "Выберите звонки с разным исходом, проверьте договорённости по одной шкале и сравните результат через неделю. Примеры фраз, таблица и чек-лист для руководителя.",
+      "reading_time": "10 мин чтения",
+      "preview_url": "https://victorysd.site/blog/preview/f072dae896b5/razbor-zvonkov-b2b/"
+    }
+  ],
   "scheduled": [],
   "published": [
     {

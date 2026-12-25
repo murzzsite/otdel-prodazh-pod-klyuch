@@ -292,7 +292,7 @@ for (const a of drafts) {
   const tok = previewToken(a.slug); const dir = path.join(outBlog, 'preview', tok, a.slug);
   fs.mkdirSync(dir, { recursive: true }); a.date ||= TODAY;
   fs.writeFileSync(path.join(dir, 'index.html'), renderArticle(a, { preview: true }));
-  draftReport.push({ slug: a.slug, path: a.rel, title: a.fm.h1 || a.fm.title, description: a.fm.description || '', reading_time: a.fm.reading_time, notified: !!a.fm.notified, preview_url: `${SITE}/blog/preview/${tok}/${a.slug}/` });
+  draftReport.push({ slug: a.slug, path: a.rel, title: a.fm.h1 || a.fm.title, description: a.fm.description || '', reading_time: a.fm.reading_time, notified: !!a.fm.notified, notify: a.fm.notify !== false, preview_url: `${SITE}/blog/preview/${tok}/${a.slug}/` });
 }
 
 // список блога
