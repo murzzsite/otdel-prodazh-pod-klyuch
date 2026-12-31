@@ -1,15 +1,15 @@
 {
   "site": "https://victorysd.site",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "razbor-zvonkov-b2b",
       "title": "Как разбирать звонки менеджеров в B2B и доводить разговор до следующего шага",
+      "url": "https://victorysd.site/blog/razbor-zvonkov-b2b/",
       "date": "2026-12-31"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "gde-teryayutsya-zayavki-v-voronke",
       "title": "Где теряются заявки: как проверить воронку продаж в B2B",
